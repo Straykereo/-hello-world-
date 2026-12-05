@@ -151,3 +151,5 @@ Below are the main limitations of the current project version and potential area
 - **Basic difficulty heuristic:** Difficulty relies solely on main word length and subword count rather than letter rarity or word frequency.
 - **Empty hints by default:** `subWords[].hint` is initialized as `""` and requires an external dictionary/definition source to populate meaningful clues.
 - **Simple normalization:** Only uppercase conversion and `Ё` -> `Е` replacement are applied; hyphenated or non-alphabetic entries are not stripped.
+
+всем братьям салам 
