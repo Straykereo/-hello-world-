@@ -1,6 +1,6 @@
 # Лог промптов и ответов (AI Assistance Log)
 
-## 1. Проектирование архитектуры и моделей данных
+## 1. Проектирование архитектуры и моделей данных.
 **Промпт:**
 > Спроектируй на Java 21 структуру классов для генератора уровней игры «Слова из слова». На вход подаются словарь `dictionary`, список главных слов `mainWords` и объект `config` (`minSubWordLength`, `minWordsToPass`, `difficultyThresholds`). На выход должен формироваться JSON со списком `levels` (`id`, `mainWord`, `difficulty`, `minWordsToPass`, `subWords` с полями `text` и `hint`), при этом `config` не должен попадать в выходной JSON. Используй `record`, `enum` и библиотеку Gson.
 
