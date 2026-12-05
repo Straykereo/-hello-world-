@@ -3,7 +3,7 @@ package words;
 import java.io.IOException;
 import java.nio.file.Path;
 
-// Точка входа  в. программу — класс с методом main.
+// Точка входа  в. Программу — класс с методом main.
 // final — чтобы от него нельзя было наследоваться (это просто запускалка, не для расширения).
 public final class Main {
 
